@@ -13,11 +13,11 @@
 <meta property="og:title" content="Srikaran Anand · Data &amp; Analytics Professional">
 <meta property="og:description" content="A portfolio built like a BI report: filter by domain and role, trace every metric to its source.">
 <meta property="og:url" content="https://srikarananand.github.io/">
-<meta property="og:image" content="https://srikarananand.github.io/assets/og-card-v2.jpg">
+<meta property="og:image" content="https://srikarananand.github.io/assets/img/og-card-v2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://srikarananand.github.io/assets/og-card-v2.jpg">
+<meta name="twitter:image" content="https://srikarananand.github.io/assets/img/og-card-v2.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -326,35 +326,6 @@ main{padding:24px clamp(16px,3vw,36px) 48px;max-width:1240px;width:100%}
 .sec-t:first-child{margin-top:0}
 footer{padding:24px 0 0;color:var(--faint);font-size:12.5px;border-top:1px solid var(--line);margin-top:36px}
 footer a{color:var(--muted)}
-
-/* Game: spot the bad data */
-.game-h{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
-.gstat{display:flex;gap:14px;font-size:13px;color:var(--faint);font-variant-numeric:tabular-nums;align-items:center}
-.gstat b{color:var(--ink);font-weight:600}
-.gwrap{overflow-x:auto;margin-top:14px;border:1px solid var(--line);border-radius:8px}
-.gtab{width:100%;border-collapse:collapse;font-size:13.5px;min-width:720px}
-.gtab th{text-align:left;font-size:12px;font-weight:600;color:var(--faint);background:#fafaf8;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
-.gtab td{padding:0;border-bottom:1px solid var(--line)}
-.gtab tr:last-child td{border-bottom:0}
-.gtab td.r,.gtab th.r{text-align:right}
-.gc{display:block;width:100%;min-height:40px;padding:8px 10px;background:none;border:0;text-align:inherit;font:inherit;color:var(--ink);white-space:nowrap;cursor:crosshair;transition:background .15s}
-.gc:hover{background:#f4f4f2}
-.gc.hit{background:var(--ok-soft);color:var(--ok);font-weight:600;cursor:default;box-shadow:inset 0 0 0 1.5px #9fd0b4}
-.gc.shown{background:var(--warn-soft);color:var(--warn);font-weight:600;cursor:default}
-.gc.hint{animation:pulse 1.2s ease 2}
-.gc.miss{animation:shake .3s ease;background:#fdecec}
-@keyframes shake{25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}
-@keyframes pulse{50%{box-shadow:inset 0 0 0 2px var(--accent)}}
-.gfound{list-style:none;display:grid;gap:6px;margin-top:12px;font-size:13.5px;color:var(--muted)}
-.gfound li{display:flex;gap:8px}
-.gfound li::before{content:"✓";color:var(--ok);font-weight:700}
-.gfound li.sh::before{content:"•";color:var(--warn)}
-.gfound b{color:var(--ink);font-weight:600}
-.gctl{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center}
-.gdone{margin-top:14px;background:var(--accent-soft);border-radius:8px;padding:12px 14px;font-size:14.5px}
-.gdone b{font-weight:600}
-.gdone a{color:var(--accent);font-weight:500;text-decoration:underline;text-underline-offset:3px}
-.gnote{font-size:12px;color:var(--faint);margin-top:8px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -432,25 +403,6 @@ footer a{color:var(--muted)}
             <p class="cs">Click a job to open it.</p>
             <div class="tlw"><svg id="tl" viewBox="0 0 600 168" role="img" aria-label="Career timeline from 2017 to 2026"></svg></div>
           </div>
-        </div>
-
-        <div class="card" id="game">
-          <div class="game-h">
-            <div>
-              <h3 class="ct">Quick game: spot the bad data</h3>
-              <p class="cs">This vendor delivery table has 5 data errors that would break a procurement dashboard. Click the cells you think are wrong.</p>
-            </div>
-            <div class="gstat" aria-live="polite"><span>Found <b id="g-found">0</b> of 5</span><span>Misses <b id="g-miss">0</b></span><span>Time <b id="g-time">0s</b></span></div>
-          </div>
-          <div class="gwrap"><table class="gtab" id="gtab"></table></div>
-          <ul class="gfound" id="g-list"></ul>
-          <div id="g-done"></div>
-          <div class="gctl">
-            <button class="btn" type="button" id="g-hint">Hint</button>
-            <button class="btn" type="button" id="g-show">Show answers</button>
-            <button class="btn" type="button" id="g-reset">Start over</button>
-          </div>
-          <p class="gnote">Made-up sample data. On a phone, swipe the table sideways to see every column.</p>
         </div>
 
         <div class="card" id="qa-card">
@@ -1011,63 +963,6 @@ function readURL(){
   const h=location.hash.slice(1);
   if(h.indexOf("=")>0){h.split("&").forEach(kv=>{const p=kv.split("=");if(p[0]==="domain"&&DOMAINS.some(x=>x.k===p[1]))S.domain=p[1];if(p[0]==="role"&&ROLES.some(x=>x.k===p[1]))S.role=p[1]});try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}}
 }
-
-/* ---------- Game: spot the bad data ---------- */
-const G_COLS=[["PO number",""],["Vendor",""],["Item",""],["Shipped",""],["Delivered",""],["Qty","r"],["Unit cost","r"]];
-const G_ROWS=[
-  ["PO-10421","Northwind Steel","Valve, 6 in","2024-03-04","2024-03-11","120","$42.10"],
-  ["PO-10422","Apex Fittings","Flange gasket","2024-03-05","2024-03-09","800","$3.75"],
-  ["PO-10423","Northwind Stl.","Pipe coupling","2024-03-06","2024-03-14","60","$18.40"],
-  ["PO-10424","Coastal Supply","Pressure gauge","2024-03-07","2024-03-02","25","$96.00"],
-  ["PO-10425","Apex Fittings","Bolt set","2024-03-08","2024-03-12","-40","$11.20"],
-  ["PO-10422","Delta Valve Co.","Ball valve","2024-03-08","2024-03-15","30","$210.00"],
-  ["PO-10427","Coastal Supply","Pipe clamp","2024-03-09","2024-03-13","300","$4,210.00"],
-  ["PO-10428","Delta Valve Co.","Gate valve","2024-03-10","2024-03-18","15","$185.00"]
-];
-const G_ERR={
-  "2-1":["Same vendor, two spellings","Northwind's spend and on-time rate get split across two vendor records."],
-  "3-4":["Delivered before it shipped","Lead time comes out negative and skews on-time delivery."],
-  "4-5":["Negative quantity","A purchase order can't order -40 units, so totals and spend come out wrong."],
-  "5-0":["Duplicate PO number","PO-10422 appears twice, so it gets double-counted in spend against contract."],
-  "6-6":["Unit cost about 100× too high","Likely a decimal slip ($42.10 → $4,210.00) that adds about $1.25M of spend."]
-};
-const GS={found:{},shown:{},miss:0,t0:0,timer:null};
-function gTick(){$("g-time").textContent=GS.t0?Math.round((Date.now()-GS.t0)/1000)+"s":"0s"}
-function gRender(){
-  $("gtab").innerHTML='<thead><tr>'+G_COLS.map(c=>'<th class="'+c[1]+'">'+c[0]+'</th>').join("")+'</tr></thead><tbody>'+
-    G_ROWS.map((r,i)=>'<tr>'+r.map((v,j)=>'<td class="'+G_COLS[j][1]+'"><button type="button" class="gc" data-k="'+i+'-'+j+'">'+esc(v)+'</button></td>').join("")+'</tr>').join("")+'</tbody>';
-}
-function gUpdate(){
-  const nf=Object.keys(GS.found).length,ns=Object.keys(GS.shown).length;
-  $("g-found").textContent=nf;$("g-miss").textContent=GS.miss;
-  $("g-list").innerHTML=Object.keys(G_ERR).filter(k=>GS.found[k]||GS.shown[k]).map(k=>'<li class="'+(GS.shown[k]?'sh':'')+'"><span><b>'+esc(G_ERR[k][0])+'.</b> '+esc(G_ERR[k][1])+'</span></li>').join("");
-  if(nf+ns===5){
-    clearInterval(GS.timer);GS.timer=null;
-    const secs=GS.t0?Math.round((Date.now()-GS.t0)/1000):0;
-    $("g-done").innerHTML='<div class="gdone">'+(ns?'<b>Answers shown.</b> You found '+nf+' of 5.':'<b>All 5 found in '+secs+'s'+(GS.miss?' with '+GS.miss+' miss'+(GS.miss>1?'es':''):' with no misses')+'.</b>')+
-      ' Catching errors like these, across far more rows, is the work I did at Deloitte: I kept the asset records behind executive dashboards accurate and audit-ready for 5,000+ miles of infrastructure. <a href="#experience" data-go="experience" data-scroll="e-deloitte">See the Deloitte role →</a></div>';
-  } else $("g-done").innerHTML="";
-}
-function gReset(){GS.found={};GS.shown={};GS.miss=0;GS.t0=0;clearInterval(GS.timer);GS.timer=null;gTick();gRender();gUpdate()}
-$("gtab").addEventListener("click",e=>{
-  const b=e.target.closest(".gc");if(!b)return;const k=b.getAttribute("data-k");
-  if(GS.found[k]||GS.shown[k])return;
-  if(Object.keys(GS.found).length+Object.keys(GS.shown).length===5)return;
-  if(!GS.t0){GS.t0=Date.now();GS.timer=setInterval(gTick,1000)}
-  if(G_ERR[k]){GS.found[k]=1;b.classList.remove("hint");b.classList.add("hit");b.setAttribute("aria-label",b.textContent+": error found, "+G_ERR[k][0])}
-  else{GS.miss++;b.classList.remove("miss");void b.offsetWidth;b.classList.add("miss");setTimeout(()=>b.classList.remove("miss"),400)}
-  gUpdate();
-});
-$("g-hint").addEventListener("click",()=>{
-  const k=Object.keys(G_ERR).find(k=>!GS.found[k]&&!GS.shown[k]);if(!k)return;
-  const b=document.querySelector('.gc[data-k="'+k+'"]');b.classList.remove("hint");void b.offsetWidth;b.classList.add("hint");
-  b.closest("tr").scrollIntoView({block:"nearest",inline:"nearest"});
-});
-$("g-show").addEventListener("click",()=>{
-  Object.keys(G_ERR).forEach(k=>{if(!GS.found[k]){GS.shown[k]=1;document.querySelector('.gc[data-k="'+k+'"]').classList.add("shown")}});gUpdate();
-});
-$("g-reset").addEventListener("click",gReset);
-gReset();
 
 buildNav();
 slicer($("f-domain"),DOMAINS,"domain");
