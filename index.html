@@ -7,17 +7,19 @@
 <meta name="description" content="Srikaran Anand is a data and analytics professional in business intelligence, data analysis and AI analytics, formerly at Deloitte. His portfolio reads like a BI report: filter his work by domain and role, and trace every metric to its source.">
 <meta name="author" content="Srikaran Anand">
 <link rel="canonical" href="https://srikarananand.github.io/">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171a20" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Srikaran Anand">
 <meta property="og:title" content="Srikaran Anand · Data &amp; Analytics Professional">
 <meta property="og:description" content="A portfolio built like a BI report: filter by domain and role, trace every metric to its source.">
 <meta property="og:url" content="https://srikarananand.github.io/">
-<meta property="og:image" content="https://srikarananand.github.io/assets/img/og-card-v2.jpg">
+<meta property="og:image" content="https://srikarananand.github.io/assets/og-card-v2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://srikarananand.github.io/assets/img/og-card-v2.jpg">
+<meta name="twitter:image" content="https://srikarananand.github.io/assets/og-card-v2.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -42,6 +44,8 @@ TYPE    Inter throughout; four sizes; tabular figures for numbers
   --ok:#23804c;--ok-soft:#e8f5ee;--warn:#8a5410;--warn-soft:#fbf1e2;
   --font:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --side:240px;--hdr:58px;
+  --hover:#f4f4f2;--sub:#fafaf8;--line-3:#c4c4bf;--accent-h:#195d96;--bar:#d9d9d4;--track:#e6e6e2;--grid:#ececE8;--ok-line:#b9dcc8;--on-accent:#fff;--shadow:0 12px 40px rgba(0,0,0,.14);
+  --tl-edu:#dfe7ee;--tl-int:#e6e6e2;
 }
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html{-webkit-text-size-adjust:100%}
@@ -50,7 +54,7 @@ img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;border-radius:6px;z-index:100}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--on-accent);padding:8px 12px;border-radius:6px;z-index:100}
 .skip:focus{left:8px}
 .num{font-variant-numeric:tabular-nums}
 .hidden{display:none!important}
@@ -64,9 +68,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hdr .fresh{font-size:13px;color:var(--faint);display:flex;align-items:center;gap:7px;white-space:nowrap}
 .hdr .fresh i{width:8px;height:8px;border-radius:50%;background:var(--ok)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;font:500 14px/1 var(--font);padding:0 14px;border-radius:8px;border:1px solid var(--line-2);background:var(--card);color:var(--ink);white-space:nowrap;transition:background .12s,border-color .12s}
-.btn:hover{background:#f6f6f4;border-color:#c4c4bf}
-.btn.pri{background:var(--accent);border-color:var(--accent);color:#fff}
-.btn.pri:hover{background:#195d96}
+.btn:hover{background:var(--hover);border-color:var(--line-3)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.pri:hover{background:var(--accent-h)}
 .filt-btn{display:none}
 @media (max-width:900px){.hdr .fresh,.hdr .who span{display:none}.filt-btn{display:inline-flex}}
 @media (max-width:520px){.hdr .li{display:none}}
@@ -77,14 +81,14 @@ button{font:inherit;color:inherit;cursor:pointer}
 .side h2{font-size:12.5px;font-weight:600;color:var(--faint);margin:0 8px 6px}
 .pages{list-style:none;display:grid;gap:2px;margin-bottom:22px}
 .pages a{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:7px;color:var(--muted);font-size:14.5px;font-weight:500}
-.pages a:hover{background:#f4f4f2;color:var(--ink)}
+.pages a:hover{background:var(--hover);color:var(--ink)}
 .pages a[aria-current="page"]{background:var(--accent-soft);color:var(--accent)}
 .pages svg{width:17px;height:17px;flex:none}
 .slicer{border:1px solid var(--line);border-radius:9px;padding:10px 8px 8px;margin-bottom:12px}
 .slicer h3{font-size:13px;font-weight:600;margin:0 4px 6px;display:flex;justify-content:space-between}
 .slicer h3 button{background:none;border:0;color:var(--accent);font-size:12.5px;font-weight:500}
 .opt{display:flex;align-items:center;gap:9px;width:100%;background:none;border:0;padding:6px 6px;border-radius:6px;text-align:left;font-size:13.5px;color:var(--muted)}
-.opt:hover{background:#f4f4f2;color:var(--ink)}
+.opt:hover{background:var(--hover);color:var(--ink)}
 .opt i{width:15px;height:15px;flex:none;border:1.5px solid var(--line-2);border-radius:50%;display:grid;place-items:center}
 .opt[aria-pressed="true"]{color:var(--ink);font-weight:500}
 .opt[aria-pressed="true"] i{border-color:var(--accent)}
@@ -135,7 +139,7 @@ main{padding:24px clamp(16px,3vw,36px) 48px;max-width:1240px;width:100%}
 .prof{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;padding:22px 24px}
 @media (max-width:860px){.prof{grid-template-columns:1fr;gap:18px}}
 .prof .top{display:flex;gap:18px;align-items:center}
-.prof .av{width:84px;height:84px;flex:none;border-radius:12px;overflow:hidden;background:#e9e9e6}
+.prof .av{width:84px;height:84px;flex:none;border-radius:12px;overflow:hidden;background:var(--track)}
 .prof .av img{width:100%;height:100%;object-fit:cover;object-position:top}
 .status{display:inline-flex;white-space:nowrap;align-items:center;gap:7px;font-size:13px;font-weight:500;color:var(--ok);background:var(--ok-soft);border-radius:999px;padding:3px 10px;margin-bottom:6px}
 .status i{width:7px;height:7px;border-radius:50%;background:var(--ok)}
@@ -160,17 +164,13 @@ main{padding:24px clamp(16px,3vw,36px) 48px;max-width:1240px;width:100%}
 .kpi .l{font-size:13.5px;color:var(--muted);line-height:1.4;margin-top:4px}
 .kpi .viz{margin-top:auto;padding-top:12px}
 .cmp{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:5px 10px;align-items:center;font-size:12px;color:var(--faint);white-space:nowrap}
-.cmp .b{height:8px;border-radius:4px;background:#d9d9d4}
+.cmp .b{height:8px;border-radius:4px;background:var(--bar)}
 .cmp .b.a{background:var(--accent)}
 .cmp .x{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
-.meter .t{height:8px;border-radius:4px;background:#e6e6e2;overflow:hidden}
+.meter .t{height:8px;border-radius:4px;background:var(--track);overflow:hidden}
 .meter .f{height:100%;background:var(--accent);border-radius:4px}
 .meter .c{display:flex;justify-content:space-between;font-size:12px;color:var(--faint);margin-top:4px}
 .meter+.meter{margin-top:8px}
-.pop{position:absolute;inset:0;background:var(--card);border:1px solid var(--accent-2);border-radius:10px;padding:14px 16px;overflow:auto;opacity:0;visibility:hidden;transition:opacity .15s;z-index:3;font-size:13px;line-height:1.45}
-.kpi.open .pop{opacity:1;visibility:visible}
-.pop .pt{display:flex;justify-content:space-between;font-size:12.5px;font-weight:600;color:var(--accent);margin-bottom:8px}
-.pop .pt button{background:none;border:0;color:var(--faint);font-size:12.5px}
 
 /* Lineage steps (shared) */
 .steps3{list-style:none;display:grid;gap:0}
@@ -184,7 +184,7 @@ main{padding:24px clamp(16px,3vw,36px) 48px;max-width:1240px;width:100%}
 /* Charts */
 .dbars{display:grid;gap:2px;margin-top:12px}
 .dbar{display:grid;grid-template-columns:130px minmax(0,1fr) 22px;gap:10px;align-items:center;background:none;border:0;padding:6px;margin:0 -6px;border-radius:6px;text-align:left;font-size:13.5px;color:var(--muted)}
-.dbar:hover{background:#f4f4f2;color:var(--ink)}
+.dbar:hover{background:var(--hover);color:var(--ink)}
 .dbar .tr{height:16px;border-radius:3px;overflow:hidden}
 .dbar .fl{display:block;height:100%;background:var(--accent-2);border-radius:3px;transition:width .3s ease}
 .dbar[aria-pressed="true"]{color:var(--ink);font-weight:500}
@@ -201,12 +201,12 @@ main{padding:24px clamp(16px,3vw,36px) 48px;max-width:1240px;width:100%}
 .qa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:14px}
 @media (max-width:860px){.qa{grid-template-columns:1fr;gap:14px}}
 .qa form{display:flex;gap:8px;margin-top:12px}
-.qa input{flex:1;min-width:0;min-height:42px;border:1px solid var(--line-2);border-radius:8px;padding:0 12px;font:400 16px var(--font);background:#fff;color:var(--ink)}
+.qa input{flex:1;min-width:0;min-height:42px;border:1px solid var(--line-2);border-radius:8px;padding:0 12px;font:400 16px var(--font);background:var(--card);color:var(--ink)}
 .qa input:focus{outline:2px solid var(--accent-2);border-color:var(--accent)}
 .sugg{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.sugg button{background:#f4f4f2;border:0;color:var(--muted);border-radius:999px;padding:6px 11px;font-size:13px}
+.sugg button{background:var(--hover);border:0;color:var(--muted);border-radius:999px;padding:6px 11px;font-size:13px}
 .sugg button:hover{background:var(--accent-soft);color:var(--accent)}
-.ans{background:#f8f8f6;border-radius:8px;padding:14px 16px;font-size:14.5px;min-height:120px}
+.ans{background:var(--sub);border-radius:8px;padding:14px 16px;font-size:14.5px;min-height:120px}
 .ans .m{font-size:12px;color:var(--faint);margin-bottom:6px}
 .ans .m b{color:var(--ok);font-weight:600}
 .ans .m b.no{color:var(--warn)}
@@ -223,19 +223,19 @@ main{padding:24px clamp(16px,3vw,36px) 48px;max-width:1240px;width:100%}
 /* Metrics table */
 .mt{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .mt-h,.mt summary{display:grid;grid-template-columns:150px minmax(0,1fr) 200px 24px;gap:16px;align-items:center;padding:12px 18px}
-.mt-h{font-size:12.5px;font-weight:600;color:var(--faint);background:#fafaf8;border-bottom:1px solid var(--line)}
+.mt-h{font-size:12.5px;font-weight:600;color:var(--faint);background:var(--sub);border-bottom:1px solid var(--line)}
 .mt details{border-top:1px solid var(--line)}
 .mt details:first-of-type{border-top:0}
 .mt summary{list-style:none;cursor:pointer}
 .mt summary::-webkit-details-marker{display:none}
-.mt summary:hover{background:#fafaf8}
+.mt summary:hover{background:var(--sub)}
 .mt .mv{font-size:20px;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
 .mt .mv small{font-size:13px;color:var(--muted);font-weight:500;margin-left:2px}
 .mt .ml{font-size:14.5px}
 .mt .ms{font-size:13px;color:var(--faint)}
 .mt .chev{width:18px;height:18px;color:var(--faint);transition:transform .15s}
 .mt details[open] .chev{transform:rotate(180deg)}
-.mt details[open] summary{background:#fafaf8}
+.mt details[open] summary{background:var(--sub)}
 .mt .body{padding:6px 18px 18px 184px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;font-size:14px}
 .mt .body .side-n{display:grid;gap:10px;align-content:start}
 .mt .body a{color:var(--accent);font-weight:500;font-size:13.5px}
@@ -266,9 +266,9 @@ main{padding:24px clamp(16px,3vw,36px) 48px;max-width:1240px;width:100%}
 .demo{padding:4px 12px 12px}
 .seg{display:inline-flex;border:1px solid var(--line-2);border-radius:8px;padding:2px;gap:2px;margin-bottom:10px}
 .seg button{background:transparent;border:0;border-radius:6px;padding:6px 10px;font-size:13px;color:var(--muted)}
-.seg button[aria-pressed="true"]{background:var(--accent);color:#fff}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
 .waffle{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px}
-.waffle i{aspect-ratio:1;border-radius:2px;background:#e3e3df;transition:background .25s}
+.waffle i{aspect-ratio:1;border-radius:2px;background:var(--track);transition:background .25s}
 .waffle i.on{background:#d68a2c}
 .demo .out{font-size:13.5px;color:var(--muted);margin-top:8px}
 .demo .out b{color:var(--ink)}
@@ -276,14 +276,14 @@ main{padding:24px clamp(16px,3vw,36px) 48px;max-width:1240px;width:100%}
 .modes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
 .mode{border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13px;color:var(--faint)}
 .mode b{display:block;font-size:14px}
-.mode.yes{border-color:#b9dcc8;background:var(--ok-soft);color:var(--ok)}
+.mode.yes{border-color:var(--ok-line);background:var(--ok-soft);color:var(--ok)}
 .mode.yes b{color:var(--ok)}
 .dots{display:flex;flex-wrap:wrap;gap:3px}
-.dots i{width:8px;height:8px;border-radius:50%;background:#e3e3df}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--track)}
 .dots i.on{background:var(--accent)}
 .dots.big i{width:18px;height:18px}
 .flow{display:flex;flex-wrap:wrap;gap:6px;list-style:none;counter-reset:s}
-.flow li{counter-increment:s;font-size:13px;color:var(--muted);background:#f4f4f2;border-radius:6px;padding:5px 9px}
+.flow li{counter-increment:s;font-size:13px;color:var(--muted);background:var(--hover);border-radius:6px;padding:5px 9px}
 .flow li::before{content:counter(s) ". ";color:var(--accent);font-weight:600}
 
 /* Experience */
@@ -311,8 +311,8 @@ main{padding:24px clamp(16px,3vw,36px) 48px;max-width:1240px;width:100%}
 
 /* Skills etc */
 .sk{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin-top:10px}
-.sk li{font-size:13px;color:var(--muted);background:#f4f4f2;border-radius:6px;padding:4px 9px;transition:all .15s}
-.sk li.hit{background:var(--accent);color:#fff}
+.sk li{font-size:13px;color:var(--muted);background:var(--hover);border-radius:6px;padding:4px 9px;transition:all .15s}
+.sk li.hit{background:var(--accent);color:var(--on-accent)}
 .sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
 .how p{color:var(--muted);font-size:14px;margin-top:4px}
 .how .d{font-size:12.5px;font-weight:600;color:var(--accent)}
@@ -326,6 +326,113 @@ main{padding:24px clamp(16px,3vw,36px) 48px;max-width:1240px;width:100%}
 .sec-t:first-child{margin-top:0}
 footer{padding:24px 0 0;color:var(--faint);font-size:12.5px;border-top:1px solid var(--line);margin-top:36px}
 footer a{color:var(--muted)}
+
+/* ---------- Dark mode (follows the system setting) ---------- */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+  --bg:#0f1115;--card:#171a20;--line:#272b34;--line-2:#363b47;--line-3:#4b5160;
+  --ink:#e8eaee;--muted:#a9afba;--faint:#7f8592;
+  --accent:#74aee0;--accent-2:#3f6385;--accent-soft:#1a2939;--accent-h:#93c1ea;
+  --ok:#6cc596;--ok-soft:#14271d;--ok-line:#2c5a41;--warn:#e2b26f;--warn-soft:#2b2316;
+  --hover:#1f232b;--sub:#1b1e25;--bar:#3b404b;--track:#2a2e37;--grid:#23272f;--on-accent:#0b1622;--shadow:0 12px 40px rgba(0,0,0,.5);
+  --tl-edu:#2a3442;--tl-int:#2c3038;color-scheme:dark}
+  :root:not([data-theme=light]) .logos img{filter:grayscale(1);opacity:.7}
+}
+:root[data-theme=dark]{
+  --bg:#0f1115;--card:#171a20;--line:#272b34;--line-2:#363b47;--line-3:#4b5160;
+  --ink:#e8eaee;--muted:#a9afba;--faint:#7f8592;
+  --accent:#74aee0;--accent-2:#3f6385;--accent-soft:#1a2939;--accent-h:#93c1ea;
+  --ok:#6cc596;--ok-soft:#14271d;--ok-line:#2c5a41;--warn:#e2b26f;--warn-soft:#2b2316;
+  --hover:#1f232b;--sub:#1b1e25;--bar:#3b404b;--track:#2a2e37;--grid:#23272f;--on-accent:#0b1622;--shadow:0 12px 40px rgba(0,0,0,.5);
+  --tl-edu:#2a3442;--tl-int:#2c3038;color-scheme:dark}
+:root[data-theme=dark] .logos img{filter:grayscale(1);opacity:.7}
+
+/* KPI cards open the drill-through panel */
+.kpi{cursor:pointer;transition:border-color .15s,box-shadow .15s}
+.kpi:hover{border-color:var(--line-3);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.kpi .more{font-size:12.5px;color:var(--accent);font-weight:500;margin-top:10px;opacity:0;transition:opacity .15s}
+.kpi:hover .more,.kpi:focus-within .more{opacity:1}
+@media (hover:none){.kpi .more{opacity:1}}
+
+/* Drill-through panel */
+.dscrim{position:fixed;inset:0;background:rgba(0,0,0,.28);z-index:75;opacity:0;transition:opacity .2s}
+.dscrim.on{opacity:1}
+.drill{position:fixed;top:0;right:0;bottom:0;width:min(480px,100vw);background:var(--card);border-left:1px solid var(--line);box-shadow:var(--shadow);z-index:80;overflow-y:auto;transform:translateX(100%);transition:transform .22s ease;padding:0 24px 28px}
+.drill.open{transform:none}
+.dr-h{position:sticky;top:0;background:var(--card);display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 0 12px;border-bottom:1px solid var(--line);margin-bottom:18px;z-index:1}
+.dr-k{font-size:12.5px;font-weight:600;color:var(--faint)}
+.dr-k span{color:var(--accent)}
+.dr-v{font-size:40px;font-weight:600;letter-spacing:-.03em;line-height:1.05;font-variant-numeric:tabular-nums}
+.dr-v small{font-size:.5em;color:var(--muted);font-weight:500;margin-left:4px}
+.dr-l{font-size:16px;margin-top:6px}
+.dr-s{font-size:13.5px;color:var(--faint);margin-top:4px}
+.drill h3{font-size:13px;font-weight:600;color:var(--faint);margin:22px 0 10px}
+.drill .viz{margin-top:16px}
+.dr-rec{border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.dr-rec .tag{font-size:12.5px;font-weight:500;color:var(--accent)}
+.dr-rec h4{font-size:16px;margin:3px 0 8px;line-height:1.35}
+.dr-rec p{font-size:14px;color:var(--muted)}
+.dr-rec p+p{margin-top:6px}
+.dr-rec p b{color:var(--ink);font-weight:600}
+.dr-rec ul{list-style:none;display:grid;gap:8px;margin-top:4px}
+.dr-rec li{font-size:14px;color:var(--muted)}
+.dr-rec li b,.dr-rec li em{color:var(--ink);font-weight:600;font-style:normal}
+.dr-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.dr-mets{display:grid;gap:8px}
+.dr-met{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:baseline;width:100%;text-align:left;background:var(--sub);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.dr-met:hover{border-color:var(--accent-2)}
+.dr-met b{font-size:17px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dr-met span{font-size:13.5px;color:var(--muted)}
+
+/* Keyboard shortcuts sheet */
+.kb{position:fixed;inset:0;z-index:90;display:grid;place-items:center;background:rgba(0,0,0,.3);padding:16px}
+.kb[hidden]{display:none}
+.kb-c{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);width:min(380px,100%);padding:20px 22px}
+.kb-c h2{font-size:16px;display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.kb-c dl{display:grid;gap:0}
+.kb-c div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.kb-c div:first-child{border-top:0}
+.kb-c dd{color:var(--muted)}
+kbd{font:500 12px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--sub);border:1px solid var(--line-2);border-bottom-width:2px;border-radius:5px;padding:2px 7px;color:var(--ink)}
+.kb-hint{font-size:12.5px;color:var(--faint);margin:10px 6px 0}
+@media (hover:none){.kb-hint{display:none}}
+.side .print-btn{width:100%;margin-top:4px}
+
+/* Intro motion: once, on first load */
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.intro .cmp .b,.intro .meter .f,.intro .dbar .fl{transform-origin:left center;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+.intro .dbar:nth-child(2) .fl{animation-delay:.05s}.intro .dbar:nth-child(3) .fl{animation-delay:.1s}.intro .dbar:nth-child(4) .fl{animation-delay:.15s}.intro .dbar:nth-child(5) .fl{animation-delay:.2s}.intro .dbar:nth-child(6) .fl{animation-delay:.25s}
+.intro #tl .bar rect{transform-box:fill-box;transform-origin:left center;animation:grow .8s cubic-bezier(.2,.7,.2,1) both}
+
+/* One-page résumé (print only) */
+#print-sheet{display:none}
+.ps-sheet{font:10pt/1.32 var(--font);color:#111;background:#fff;width:7.5in}
+#ps-measure{position:absolute;left:-9999px;top:0;visibility:hidden;pointer-events:none}
+.ps-sheet .ps-h{display:flex;align-items:baseline;gap:12pt}
+.ps-sheet .ps-h h1{font-size:19pt;line-height:1.1;letter-spacing:-.01em}
+.ps-sheet .ps-h .t{font-size:10.5pt;font-weight:600}
+.ps-sheet .ps-c{font-size:9pt;color:#333;border-bottom:1.5pt solid #111;padding:2pt 0 5pt}
+.ps-sheet .ps-sum{margin-top:7pt}
+.ps-sheet h2{font-size:9.5pt;font-weight:700;text-transform:uppercase;letter-spacing:.06em;border-bottom:.75pt solid #bbb;padding-bottom:2pt;margin:8pt 0 4pt}
+.ps-sheet .ps-kpis{display:grid;grid-template-columns:1fr 1fr;gap:3pt 18pt}
+.ps-sheet .ps-kpis div{break-inside:avoid}
+.ps-sheet .ps-kpis b{font-weight:700}
+.ps-sheet .ps-job{break-inside:avoid;margin-bottom:5pt}
+.ps-sheet .ps-job .r1{display:flex;justify-content:space-between;gap:10pt}
+.ps-sheet .ps-job .r1 b{font-size:10.5pt}
+.ps-sheet .ps-job .r1 span{color:#444;white-space:nowrap}
+.ps-sheet .ps-job .r2{color:#444;font-style:italic}
+.ps-sheet .ps-job ul{margin:2pt 0 0 13pt}
+.ps-sheet .ps-job li{margin-top:1.5pt}
+.ps-sheet .ps-proj{break-inside:avoid;margin-bottom:3pt}
+.ps-sheet .ps-sk div{margin-bottom:2pt}
+.ps-sheet .ps-f{margin-top:6pt;font-size:8.5pt;color:#555;border-top:.75pt solid #ccc;padding-top:4pt}
+@media print{
+  @page{size:letter;margin:.45in .5in}
+  :root{--ink:#111;--muted:#333;--faint:#555;--line:#ccc}
+  html,body{background:#fff!important;color:#111}
+  .hdr,.mtabs,.shell,.scrim,.dscrim,.drill,.kb,.skip,#ps-measure{display:none!important}
+  #print-sheet{display:block!important;width:auto}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -352,6 +459,8 @@ footer a{color:var(--muted)}
     <div class="slicer"><h3>Domain <button type="button" data-clear="domain" hidden>Clear</button></h3><div id="f-domain"></div></div>
     <div class="slicer"><h3>Role <button type="button" data-clear="role" hidden>Clear</button></h3><div id="f-role"></div></div>
     <p class="note">Filters apply to every page. Numbers show how many projects and jobs match.</p>
+    <button class="btn print-btn" type="button" id="print-btn" style="margin-top:14px">Save this view as a one-page résumé</button>
+    <p class="kb-hint">Press <kbd>?</kbd> for keyboard shortcuts</p>
   </aside>
 
   <main id="main">
@@ -400,8 +509,8 @@ footer a{color:var(--muted)}
           </div>
           <div class="card">
             <h3 class="ct">Career timeline</h3>
-            <p class="cs">Click a job to open it.</p>
-            <div class="tlw"><svg id="tl" viewBox="0 0 600 168" role="img" aria-label="Career timeline from 2017 to 2026"></svg></div>
+            <p class="cs">Click a job for details.</p>
+            <div class="tlw"><svg id="tl" viewBox="0 0 640 168" role="img" aria-label="Career timeline from 2017 to 2026"></svg></div>
           </div>
         </div>
 
@@ -498,6 +607,27 @@ footer a{color:var(--muted)}
   </main>
 </div>
 <div class="scrim hidden" id="scrim"></div>
+<div class="dscrim hidden" id="dscrim"></div>
+<aside class="drill" id="drill" role="dialog" aria-modal="true" aria-labelledby="dr-t" hidden>
+  <div class="dr-h"><p class="dr-k" id="dr-k">Details</p><button class="btn" type="button" id="dr-x">Close</button></div>
+  <div id="dr-body"></div>
+</aside>
+<div class="kb" id="kb" role="dialog" aria-modal="true" aria-labelledby="kb-t" hidden>
+  <div class="kb-c">
+    <h2 id="kb-t">Keyboard shortcuts <button class="btn" type="button" id="kb-x">Close</button></h2>
+    <dl>
+      <div><dt><kbd>1</kbd> – <kbd>5</kbd></dt><dd>Switch pages</dd></div>
+      <div><dt><kbd>/</kbd></dt><dd>Ask a question (Q&amp;A)</dd></div>
+      <div><dt><kbd>F</kbd></dt><dd>Jump to filters</dd></div>
+      <div><dt><kbd>C</kbd></dt><dd>Clear filters</dd></div>
+      <div><dt><kbd>P</kbd></dt><dd>Save this view as a résumé</dd></div>
+      <div><dt><kbd>Esc</kbd></dt><dd>Close a panel</dd></div>
+      <div><dt><kbd>?</kbd></dt><dd>Show or hide this list</dd></div>
+    </dl>
+  </div>
+</div>
+<div id="print-sheet" class="ps-sheet" aria-hidden="true"></div>
+<div id="ps-measure" class="ps-sheet" aria-hidden="true"></div>
 
 <script>
 {
@@ -767,17 +897,14 @@ document.addEventListener("click",e=>{
 function renderKPI4(){
   const list=OVERVIEW_KPIS.map(id=>KPIS.find(k=>k.id===id)).concat(KPIS.filter(k=>OVERVIEW_KPIS.indexOf(k.id)<0)).filter(matches).slice(0,4);
   $("kpi4").innerHTML=list.length?list.map(k=>
-    '<article class="card kpi" data-id="'+k.id+'"><div class="k-h"><span>'+esc(k.src)+'</span><button type="button" class="info" aria-label="Where this number comes from" aria-expanded="false">i</button></div>'+
-    '<div class="v">'+esc(k.val)+(k.u?'<small>'+esc(k.u)+'</small>':'')+'</div><div class="l">'+esc(k.lab)+'</div><div class="viz">'+vizHTML(k.viz)+'</div>'+
-    '<div class="pop"><div class="pt"><span>Where this comes from</span><button type="button" class="pclose">Close</button></div>'+stepsHTML(k)+(k.lim?'<p class="lim">'+esc(k.lim)+'</p>':'')+'</div></article>'
+    '<article class="card kpi" data-id="'+k.id+'"><div class="k-h"><span>'+esc(k.src)+'</span><button type="button" class="info" aria-label="Details for '+esc(k.val+' '+(k.u||'')+' '+k.lab)+'">i</button></div>'+
+    '<div class="v" data-count="'+esc(k.val)+'">'+esc(k.val)+(k.u?'<small>'+esc(k.u)+'</small>':'')+'</div><div class="l">'+esc(k.lab)+'</div><div class="viz">'+vizHTML(k.viz)+'</div>'+
+    '<div class="more" aria-hidden="true">Details →</div></article>'
   ).join(""):'<div class="empty" style="grid-column:1/-1">No headline metrics match this filter. That is a real gap, not a hidden one.</div>';
 }
 $("kpi4").addEventListener("click",e=>{
-  const card=e.target.closest(".kpi");if(!card)return;
-  if(e.target.closest(".pclose")){card.classList.remove("open");return}
-  if(e.target.closest(".info")){const o=!card.classList.contains("open");document.querySelectorAll(".kpi.open").forEach(x=>x.classList.remove("open"));if(o)card.classList.add("open")}
+  const card=e.target.closest(".kpi");if(!card)return;openMetric(card.getAttribute("data-id"),card.querySelector(".info"));
 });
-document.addEventListener("keydown",e=>{if(e.key==="Escape"){document.querySelectorAll(".kpi.open").forEach(x=>x.classList.remove("open"));closeSheet()}});
 
 /* ---------- Metrics table ---------- */
 function buildMetrics(){
@@ -873,18 +1000,18 @@ const TL=[
 function buildTimeline(){
   const x0=84,x1=592,y0=2017,y1=2028,X=y=>x0+(y-y0)/(y1-y0)*(x1-x0);
   let h="";
-  ["Education","Jobs","Internships"].forEach((n,i)=>{const y=14+i*42;h+='<text x="0" y="'+(y+15)+'" fill="#80838a" font-size="12">'+n+'</text><line x1="'+x0+'" x2="'+x1+'" y1="'+(y+11)+'" y2="'+(y+11)+'" stroke="#ececE8"/>'});
-  for(let yr=2017;yr<=2027;yr++){const xx=X(yr);h+='<line x1="'+xx+'" x2="'+xx+'" y1="8" y2="140" stroke="#f0f0ec"/><text x="'+xx+'" y="158" fill="#80838a" font-size="11" text-anchor="middle">'+(yr%2?"":yr)+'</text>'}
-  const now=X(2026.92);h+='<line x1="'+now+'" x2="'+now+'" y1="4" y2="140" stroke="#23804c" stroke-dasharray="3 3"/><text x="'+(now-4)+'" y="10" fill="#23804c" font-size="11" text-anchor="end">now</text>';
+  ["Education","Jobs","Internships"].forEach((n,i)=>{const y=14+i*42;h+='<text x="0" y="'+(y+15)+'" style="fill:var(--faint)" font-size="12">'+n+'</text><line x1="'+x0+'" x2="'+x1+'" y1="'+(y+11)+'" y2="'+(y+11)+'" style="stroke:var(--line)"/>'});
+  for(let yr=2017;yr<=2027;yr++){const xx=X(yr);h+='<line x1="'+xx+'" x2="'+xx+'" y1="8" y2="140" style="stroke:var(--grid)"/><text x="'+xx+'" y="158" style="fill:var(--faint)" font-size="11" text-anchor="middle">'+(yr%2?"":yr)+'</text>'}
+  const now=X(2026.92);h+='<line x1="'+now+'" x2="'+now+'" y1="4" y2="140" style="stroke:var(--ok)" stroke-dasharray="3 3"/><text x="'+(now-4)+'" y="10" style="fill:var(--ok)" font-size="11" text-anchor="end">now</text>';
   TL.forEach((b,i)=>{
     const y=14+b.lane*42,xs=X(b.s),w=Math.max(6,X(b.e)-xs),inside=w>=b.l.length*6+12;
-    const fill=b.lane===1?"#1f6fb2":b.lane===0?"#dfe7ee":"#e6e6e2",tc=b.lane===1&&inside?"#fff":"#55585e";
+    const fill=b.lane===1?"var(--accent)":b.lane===0?"var(--tl-edu)":"var(--tl-int)",tc=b.lane===1&&inside?"var(--on-accent)":"var(--muted)";
     h+='<g class="bar"'+(b.exp?' data-exp="'+b.exp+'" tabindex="0" role="link" aria-label="'+esc(b.tip)+'"':'')+'><title>'+esc(b.tip)+'</title>'+
-      '<rect x="'+xs+'" y="'+y+'" width="'+w+'" height="22" rx="4" fill="'+fill+'"/>'+
-      '<text x="'+(inside?xs+8:xs+w+5)+'" y="'+(y+15)+'" fill="'+tc+'" font-size="12" font-weight="'+(b.lane===1?600:400)+'">'+esc(b.l)+'</text></g>';
+      '<rect x="'+xs+'" y="'+y+'" width="'+w+'" height="22" rx="4" style="fill:'+fill+'"/>'+
+      '<text x="'+(inside?xs+8:xs+w+5)+'" y="'+(y+15)+'" style="fill:'+tc+'" font-size="12" font-weight="'+(b.lane===1?600:400)+'">'+esc(b.l)+'</text></g>';
   });
   $("tl").innerHTML=h;
-  const open=g=>{const id=g.getAttribute("data-exp");if(id)go("experience","e-"+id)};
+  const open=g=>{const id=g.getAttribute("data-exp");if(id)openJob(id,g)};
   $("tl").addEventListener("click",e=>{const g=e.target.closest(".bar");if(g)open(g)});
   $("tl").addEventListener("keydown",e=>{if(e.key==="Enter"){const g=e.target.closest(".bar");if(g)open(g)}});
 }
@@ -896,13 +1023,12 @@ function ask(q){
   const hit=INTENTS.find(x=>x.re.test(t)),out=$("answer");
   if(!hit){out.innerHTML='<p class="m"><b class="no">Declined</b> · not in the approved answers</p><p>I won\'t guess at that. Try a question about experience, results, tools or work status, or <a href="mailto:srikaran13@gmail.com">email Srikaran</a> directly.</p>';return}
   const src=hit.k?"metric":hit.m?hit.m.toLowerCase():"section";
-  const more=hit.k?'<p style="margin-top:8px"><a href="#metrics" data-metric="'+hit.k+'">See this metric and its source →</a></p>':hit.link?'<p style="margin-top:8px"><a href="#skills" data-go="skills">Open Skills &amp; education →</a></p>':'';
+  const more=hit.k?'<p style="margin-top:8px"><a href="#metrics" data-metric="'+hit.k+'">See where this number comes from →</a></p>':hit.link?'<p style="margin-top:8px"><a href="#skills" data-go="skills">Open Skills &amp; education →</a></p>':'';
   out.innerHTML='<p class="m"><b>Matched</b> · '+esc(src)+'</p><p>'+hit.a+'</p>'+more;
 }
 document.addEventListener("click",e=>{
   const a=e.target.closest("[data-metric]");if(!a)return;e.preventDefault();
-  const id=a.getAttribute("data-metric");S.domain=null;S.role=null;render();go("metrics","m-"+id);
-  const d=$("m-"+id);if(d)d.open=true;
+  openMetric(a.getAttribute("data-metric"),a);
 });
 function buildAsk(){
   $("sugg").innerHTML=SUGG.map(s=>'<button type="button">'+esc(s)+'</button>').join("");
@@ -951,6 +1077,7 @@ function render(){
   if(S.role){const r=ROLE_BRIEF[S.role];br+='<div class="card"><p class="lab">'+esc(nameOf(ROLES,S.role))+'</p><h3>You hand me: '+esc(r.h)+'</h3><p><b>You get:</b> '+esc(r.g)+'</p></div>'}
   $("brief").innerHTML=br;$("brief").classList.toggle("hidden",!br);
   syncURL();
+  if(typeof buildPrint==="function")buildPrint();
 }
 $("fsum").addEventListener("click",e=>{const b=e.target.closest("[data-x]");if(!b)return;S[b.getAttribute("data-x")]=null;render()});
 
@@ -964,11 +1091,139 @@ function readURL(){
   if(h.indexOf("=")>0){h.split("&").forEach(kv=>{const p=kv.split("=");if(p[0]==="domain"&&DOMAINS.some(x=>x.k===p[1]))S.domain=p[1];if(p[0]==="role"&&ROLES.some(x=>x.k===p[1]))S.role=p[1]});try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}}
 }
 
+/* ---------- Drill-through panel ---------- */
+let drLast=null;
+const projOf=id=>PROJ.find(p=>p.id===id),jobOf=id=>EXP.find(j=>j.id===id);
+function projCard(p){
+  return '<div class="dr-rec"><p class="tag">'+esc(p.tag)+'</p><h4>'+esc(p.t)+'</h4><p><b>Result:</b> '+esc(p.res)+'</p><p><b>How:</b> '+esc(p.how)+'</p>'+(p.origin?'<p>'+esc(p.origin)+'</p>':'')+
+    (p.lim?'<p><span class="lim">Limit: '+esc(p.lim)+'</span></p>':'')+'<p style="font-size:13px">'+p.tools.map(esc).join(" · ")+'</p>'+
+    '<div class="dr-acts">'+p.links.map(l=>'<a class="btn'+(l[2]?' pri':'')+'" href="'+l[1]+'" target="_blank" rel="noopener">'+esc(l[0])+'</a>').join("")+
+    '<a class="btn" href="#projects" data-go="projects" data-scroll="p-'+p.id+'" data-close>See on Projects page</a></div></div>';
+}
+function jobCard(j){
+  return '<div class="dr-rec"><p class="tag">'+esc(j.when)+' · '+esc(j.where)+'</p><h4>'+esc(j.co)+'</h4><p>'+esc(j.sub)+'</p>'+
+    (j.meta?j.meta.map(m=>'<p><b>'+esc(m[0])+':</b> '+esc(m[1])+'</p>').join(""):'')+
+    '<ul style="margin-top:10px">'+j.items.map(i=>'<li><b>'+esc(i[0])+'.</b> '+i[1]+'</li>').join("")+'</ul>'+
+    '<div class="dr-acts"><a class="btn" href="#experience" data-go="experience" data-scroll="e-'+j.id+'" data-close>See on Experience page</a></div></div>';
+}
+function metList(list){
+  return list.length?'<h3>Metrics from this work</h3><div class="dr-mets">'+list.map(k=>'<button type="button" class="dr-met" data-open-metric="'+k.id+'"><b>'+esc(k.val)+(k.u?(k.u[0]==='%'?'':' ')+esc(k.u):'')+'</b><span>'+esc(k.lab)+'</span></button>').join("")+'</div>':'';
+}
+function openDrill(kind,html,from){
+  drLast=from||document.activeElement;
+  $("dr-k").innerHTML=kind;$("dr-body").innerHTML=html;
+  const d=$("drill"),sc=$("dscrim");d.hidden=false;sc.classList.remove("hidden");d.scrollTop=0;
+  requestAnimationFrame(()=>{d.classList.add("open");sc.classList.add("on")});
+  setTimeout(()=>$("dr-x").focus(),30);
+}
+function closeDrill(){
+  const d=$("drill"),sc=$("dscrim");if(d.hidden)return;
+  d.classList.remove("open");sc.classList.remove("on");
+  setTimeout(()=>{d.hidden=true;sc.classList.add("hidden")},230);
+  if(drLast&&document.contains(drLast))try{drLast.focus()}catch(e){}
+}
+function openMetric(id,from){
+  const k=KPIS.find(x=>x.id===id);if(!k)return;
+  const p=k.proj&&projOf(k.proj),j=k.exp&&jobOf(k.exp);
+  const sib=KPIS.filter(x=>x.id!==k.id&&((k.proj&&x.proj===k.proj)||(k.exp&&x.exp===k.exp)));
+  openDrill('Metric · <span>'+esc(k.src)+'</span>',
+    '<h2 class="dr-v" id="dr-t">'+esc(k.val)+(k.u?'<small>'+esc(k.u)+'</small>':'')+'</h2><p class="dr-l">'+esc(k.lab)+'</p>'+
+    (k.viz?'<div class="viz">'+vizHTML(k.viz)+'</div>':'')+
+    '<h3>Where this number comes from</h3>'+stepsHTML(k)+(k.lim?'<p style="margin-top:6px"><span class="lim">'+esc(k.lim)+'</span></p>':'')+
+    (p?'<h3>The project</h3>'+projCard(p):'')+(j?'<h3>The job</h3>'+jobCard(j):'')+metList(sib),from);
+}
+function openJob(id,from){
+  const j=jobOf(id);if(!j)return;
+  openDrill('Job · <span>'+esc(j.when)+'</span>','<h2 class="dr-v" id="dr-t" style="font-size:30px">'+esc(j.co)+'</h2><p class="dr-s">'+esc(j.sub)+'</p><h3>What I did</h3>'+jobCard(j)+metList(KPIS.filter(k=>k.exp===id)),from);
+}
+$("dr-x").addEventListener("click",closeDrill);
+$("dscrim").addEventListener("click",closeDrill);
+$("drill").addEventListener("click",e=>{
+  const m=e.target.closest("[data-open-metric]");if(m){openMetric(m.getAttribute("data-open-metric"),drLast);return}
+  if(e.target.closest("[data-close]"))closeDrill();
+});
+
+/* ---------- One-page résumé (print) ---------- */
+const strip=h=>String(h).replace(/<[^>]+>/g,"");
+function buildPrint(){
+  const LV=[{sec:2,pr:2,kp:4,sk:8},{sec:1,pr:2,kp:4,sk:8},{sec:1,pr:1,kp:4,sk:8},{sec:1,pr:1,kp:4,sk:6},{sec:1,pr:1,kp:2,sk:6},{sec:1,pr:0,kp:2,sk:5}];
+  const ms=$("ps-measure"),max=10*96;let html="";
+  if(getComputedStyle(ms).display==="none")return; // already in print layout: keep the sheet built on screen
+  for(let i=0;i<LV.length;i++){html=renderSheet(LV[i]);ms.innerHTML=html;if(ms.scrollHeight<=max)break}
+  ms.innerHTML="";$("print-sheet").innerHTML=html;
+}
+function renderSheet(o){
+  const any=S.domain||S.role;
+  const view=any?[S.role&&nameOf(ROLES,S.role),S.domain&&nameOf(DOMAINS,S.domain)].filter(Boolean).join(" · "):"All work";
+  let kp=OVERVIEW_KPIS.map(id=>KPIS.find(k=>k.id===id)).concat(KPIS.filter(k=>OVERVIEW_KPIS.indexOf(k.id)<0)).filter(matches);
+  if(kp.length<4)kp=kp.concat(OVERVIEW_KPIS.map(id=>KPIS.find(k=>k.id===id)).filter(k=>kp.indexOf(k)<0));
+  kp=kp.slice(0,o.kp);
+  const jobs=EXP.slice(); // every job, in date order; matching jobs get more detail
+  let pr=PROJ.filter(matches);pr=pr.concat(PROJ.filter(p=>p.feat&&pr.indexOf(p)<0));
+  pr=pr.slice(0,o.pr);
+  const used={};RECS.filter(matches).forEach(r=>r.tools.forEach(t=>used[t.toLowerCase()]=1));
+  const grp=[["BI and data",[0,1]],["Analytics and AI",[3,2]],["Finance, cloud and delivery",[5,4]]];
+  const skills=grp.map(g=>{const pool=g[1].flatMap(i=>SKILLS[i][1]);const l=pool.slice().sort((a,b)=>(used[b.toLowerCase()]?1:0)-(used[a.toLowerCase()]?1:0)).slice(0,o.sk);return '<div><b>'+g[0]+':</b> '+l.map(esc).join(", ")+'</div>'}).join("");
+  const firstSent=t=>{const m=String(t).match(/^.*?[.!?](\s|$)/);return m?m[0].trim():t};
+  const nBul=j=>{const m=any&&matches(j);if(j.id==="hamm"||j.id==="osu")return m?o.sec:1;return any&&!m?1:3};
+  return '<div class="ps-h"><h1>Srikaran Anand</h1><p class="t">Data &amp; Analytics Professional'+(S.role?' · '+esc(nameOf(ROLES,S.role)):'')+'</p></div>'+
+    '<p class="ps-c">srikaran13@gmail.com · (405) 780-3336 · linkedin.com/in/srikarananand · srikarananand.github.io<br>California, open to relocate or remote · U.S. work authorized (OPT through July 2027, plus STEM OPT)</p>'+
+    '<p class="ps-sum">I build KPI dashboards and forecasts for energy, supply chain and insurance operations teams, so reporting takes less time and budgets miss less often.</p>'+
+    '<h2>Selected results</h2><div class="ps-kpis">'+kp.map(k=>'<div><b>'+esc(k.val)+(k.u?(k.u[0]==='%'?'':' ')+esc(k.u):'')+'</b> '+esc(k.lab)+'</div>').join("")+'</div>'+
+    '<h2>Experience</h2>'+jobs.map(j=>'<div class="ps-job"><div class="r1"><b>'+esc(j.co)+'</b><span>'+esc(j.when)+' · '+esc(j.where)+'</span></div><div class="r2">'+esc(j.sub)+'</div><ul>'+
+      j.items.slice(0,nBul(j)).map(i=>'<li><b>'+esc(i[0])+'.</b> '+esc(strip(i[1]))+'</li>').join("")+'</ul></div>').join("")+
+    (pr.length?'<h2>Projects</h2>':'')+pr.map(p=>'<div class="ps-proj"><b>'+esc(p.t)+'</b> '+esc(firstSent(p.res))+'</div>').join("")+
+    '<h2>Skills</h2><div class="ps-sk">'+skills+'</div>'+
+    '<h2>Education and recognition</h2><div>M.S., Business Analytics &amp; Data Science, Oklahoma State (2026) · MBA, IPE Hyderabad (2022) · BBA, Jain (2020)</div>'+
+    '<div>National Champion, Purdue Data4Good Datathon (2024) · CERAWeek 2026 NextGen Cohort</div>'+
+    '<p class="ps-f">Generated from srikarananand.github.io · View: '+esc(view)+'</p>';
+}
+window.addEventListener("beforeprint",buildPrint);
+function printView(){buildPrint();try{window.print()}catch(e){}}
+$("print-btn").addEventListener("click",printView);
+
+/* ---------- Keyboard shortcuts ---------- */
+function toggleKB(on){const k=$("kb");const show=on===undefined?k.hidden:on;k.hidden=!show;if(show)$("kb-x").focus()}
+$("kb-x").addEventListener("click",()=>toggleKB(false));
+$("kb").addEventListener("click",e=>{if(e.target===$("kb"))toggleKB(false)});
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"){toggleKB(false);closeDrill();closeSheet();return}
+  if(e.metaKey||e.ctrlKey||e.altKey)return;
+  const t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.isContentEditable))return;
+  const n=parseInt(e.key,10);
+  if(n>=1&&n<=PAGES.length){closeDrill();toggleKB(false);go(PAGES[n-1].k);return}
+  const k=e.key.toLowerCase();
+  if(e.key==="?"){e.preventDefault();toggleKB();return}
+  if(e.key==="/"){e.preventDefault();closeDrill();toggleKB(false);go("overview","qa-card");setTimeout(()=>$("ask-in").focus({preventScroll:true}),350);return}
+  if(k==="f"){e.preventDefault();toggleKB(false);if(matchMedia("(max-width:900px)").matches)openSheet();const o=document.querySelector("#f-domain .opt");if(o)o.focus();return}
+  if(k==="c"){S.domain=null;S.role=null;render();return}
+  if(k==="p"){e.preventDefault();printView();return}
+});
+
+/* ---------- Intro motion (once, first load) ---------- */
+function countUp(el){
+  const txt=el.getAttribute("data-count"),small=el.querySelector("small"),sm=small?small.outerHTML:"";
+  const nums=[];txt.replace(/\d[\d,]*(?:\.\d+)?/g,m=>{nums.push(m);return m});
+  if(!nums.length)return;
+  const t0=performance.now(),dur=900;
+  const fmt=(m,p)=>{const dec=(m.split(".")[1]||"").length,v=parseFloat(m.replace(/,/g,""))*p;let o=v.toFixed(dec);if(m.indexOf(",")>=0)o=Number(o).toLocaleString("en-US",{minimumFractionDigits:dec,maximumFractionDigits:dec});return o};
+  const step=now=>{const p=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-p,3);let i=0;
+    el.innerHTML=esc(txt.replace(/\d[\d,]*(?:\.\d+)?/g,()=>fmt(nums[i++],e)))+sm;
+    if(p<1)requestAnimationFrame(step);else el.innerHTML=esc(txt)+sm};
+  requestAnimationFrame(step);
+}
+function intro(){
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches||S.page!=="overview")return;
+  const ov=$("pg-overview");ov.classList.add("intro");
+  document.querySelectorAll("#kpi4 .v[data-count]").forEach(countUp);
+  setTimeout(()=>ov.classList.remove("intro"),1400);
+}
+
 buildNav();
 slicer($("f-domain"),DOMAINS,"domain");
 slicer($("f-role"),ROLES,"role");
 buildMetrics();buildProjects();buildExp();buildSkills();buildBars();buildTimeline();buildAsk();
-readURL();render();showPage(location.hash.slice(1)||"overview");
+readURL();render();showPage(location.hash.slice(1)||"overview");intro();
 }
 </script>
 </body>
