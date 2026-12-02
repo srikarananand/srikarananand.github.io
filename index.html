@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Srikaran Anand · Data &amp; Analytics Professional | BI, Forecasting, Operations &amp; Supply Chain Analytics, Data Science</title>
-<meta name="description" content="Srikaran Anand is a data and analytics professional in business intelligence, data engineering and data science, formerly at Deloitte. His portfolio reads like a BI report: filter his work by domain and role, and trace every metric to its source.">
+<meta name="description" content="Srikaran Anand is a data and analytics professional in business intelligence, data analysis and AI analytics, formerly at Deloitte. His portfolio reads like a BI report: filter his work by domain and role, and trace every metric to its source.">
 <meta name="author" content="Srikaran Anand">
 <link rel="canonical" href="https://srikarananand.github.io/">
 <meta name="theme-color" content="#ffffff">
@@ -13,11 +13,11 @@
 <meta property="og:title" content="Srikaran Anand · Data &amp; Analytics Professional">
 <meta property="og:description" content="A portfolio built like a BI report: filter by domain and role, trace every metric to its source.">
 <meta property="og:url" content="https://srikarananand.github.io/">
-<meta property="og:image" content="https://srikarananand.github.io/assets/img/og-card.jpg">
+<meta property="og:image" content="https://srikarananand.github.io/assets/img/og-card-v2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://srikarananand.github.io/assets/img/og-card.jpg">
+<meta name="twitter:image" content="https://srikarananand.github.io/assets/img/og-card-v2.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -381,7 +381,7 @@ footer a{color:var(--muted)}
             </div>
           </div>
           <dl class="facts">
-            <div><dt>Looking for</dt><dd><b>BI, data analysis, AI analytics</b><br><span>Also data engineering and data science</span></dd></div>
+            <div><dt>Looking for</dt><dd><b>BI, data analysis, AI analytics</b><br><span>Also data science</span></dd></div>
             <div><dt>Work status</dt><dd><b>U.S. work authorized</b><br><span>OPT through July 2027, plus STEM OPT</span></dd></div>
             <div><dt>Location</dt><dd><b>Irvine, California</b><br><span>Open to relocate, or remote</span></dd></div>
             <div><dt>Type</dt><dd><b>Full-time or contract</b></dd></div>
@@ -515,7 +515,6 @@ var ROLES=[
   {k:"ai",n:"AI-Enabled Analytics"},
   {k:"ba",n:"Business Analyst"},
   {k:"da",n:"Data Analyst"},
-  {k:"de",n:"Data Engineer"},
   {k:"ds",n:"Data Scientist"},
   {k:"fin",n:"Finance Analytics"},
   {k:"cons",n:"Analytics Consultant"}
@@ -534,7 +533,6 @@ var ROLE_BRIEF={
   ai:{h:"A business question asked in plain English.",g:"An assistant that answers only from approved metrics and says no when it should. Try the governed box at the top of this page."},
   ba:{h:"Stakeholders with a fuzzy question.",g:"Agreed KPI definitions, specs and a working dashboard, as I did for Deloitte supply chain and procurement clients: start from the client's question, then bring in the right specialists."},
   da:{h:"Numbers the team does not fully trust.",g:"Analysis that shows its sources: every quote in the policy matrix checked against the original, and 5,000+ miles of asset records made audit-ready."},
-  de:{h:"Data scattered across systems.",g:"One consolidated source. At Deloitte, Python pipelines moved client data from multiple sources onto one central server: dashboards loaded 66% faster, with near-real-time reporting."},
   ds:{h:"A forecast or classification question.",g:"A model tested on data it has not seen: clustering, forecasting and classification, each with its limits stated."},
   fin:{h:"Forecasts and variance reviews that take too long to assemble.",g:"Rolling forecasts and variance analysis at Accuserve, with agents that pull and reconcile NetSuite data. The closest fit is fintech."},
   cons:{h:"A budgeting question with real money behind it.",g:"A recommendation, not just a chart: use a flat 3% rule and hold at least 6.9% in contingency, backed by 51 states and 16 years of prices."}
@@ -545,7 +543,7 @@ var KPIS=[
   {id:"fpa",feat:1,val:"72",u:"%",lab:"less time gathering FP&A data",src:"Accuserve · 2026",d:["insurance","finance"],r:["bi","ai","fin"],exp:"accuserve",
    viz:{t:"ba",a:100,b:28,al:"before",bl:"after",fmt:"idx"},
    lin:["NetSuite finance data, gathered by hand for FP&A reporting","AI agents that pull and reconcile the NetSuite data","72% less time spent gathering data"]},
-  {id:"lag",feat:1,val:"66",u:"%",lab:"faster dashboard loads after consolidating client data onto one server",src:"Deloitte · 2022–24",d:["energy","supply"],r:["de","da","bi","cons"],exp:"deloitte",
+  {id:"lag",feat:1,val:"66",u:"%",lab:"faster dashboard loads after consolidating client data onto one server",src:"Deloitte · 2022–24",d:["energy","supply"],r:["da","bi","cons"],exp:"deloitte",
    viz:{t:"ba",a:100,b:34,al:"before",bl:"after",fmt:"idx",cap:"load time, indexed to 100"},
    lin:["Client data spread across multiple different sources","Python pipelines that moved it onto one central server","Dashboards load 66% faster, with near-real-time reporting"]},
   {id:"budget",feat:1,val:"42% → 13%",lab:"state-years where the electricity budget missed by over 5%",src:"Electricity cost-risk study",d:["energy","finance"],r:["ds","fin","cons","da"],proj:"electricity",
@@ -555,7 +553,7 @@ var KPIS=[
    viz:{t:"ba",a:108,b:28,al:"before",bl:"after",fmt:"min"},
    lin:["122K one-off driving segments for a freight carrier","Fuzzy C-Means clustering into 35 peer groups","Error fell from 108 to 28 minutes; within 1.1% of Google Maps on a test trip"],
    lim:"Team of four; I led the clustering."},
-  {id:"askkpi",feat:1,val:"90",u:"%",lab:"of 115 new business questions answered correctly",src:"Ask the KPI",d:[],cross:1,r:["ai","de","bi"],proj:"askkpi",
+  {id:"askkpi",feat:1,val:"90",u:"%",lab:"of 115 new business questions answered correctly",src:"Ask the KPI",d:[],cross:1,r:["ai","bi"],proj:"askkpi",
    viz:{t:"multi",items:[{l:"answered correctly",v:90},{l:"out-of-scope declined",v:96}]},
    lin:["10 approved metrics, each with fixed SQL","Each question routes to one metric; the model never writes a number","90% answered correctly; 96% of out-of-scope questions declined"],
    lim:"Only the rule-based router is measured so far."},
@@ -563,7 +561,7 @@ var KPIS=[
    viz:{t:"ratio",n:75,N:156},
    lin:["200,119 transactions for 50 small businesses","7-day risk label; decision tree, XGBoost and SHAP","75 of 156 shortfalls caught, each with a plain-language reason"],
    lim:"Synthetic data."},
-  {id:"report",val:"40",u:"%",lab:"less effort on recurring program reporting",src:"Oklahoma State · 2025–26",d:["policy"],r:["bi","da","de"],exp:"osu",
+  {id:"report",val:"40",u:"%",lab:"less effort on recurring program reporting",src:"Oklahoma State · 2025–26",d:["policy"],r:["bi","da"],exp:"osu",
    viz:{t:"ba",a:100,b:60,al:"before",bl:"after",fmt:"idx"},
    lin:["Recurring university program reporting","Automated with Python","40% less effort"]},
   {id:"miles",val:"5,000+",u:"mi",lab:"of infrastructure asset records kept accurate and audit-ready",src:"Deloitte · 2022–24",d:["energy","supply"],r:["da"],exp:"deloitte",
@@ -596,7 +594,7 @@ var PROJ=[
    res:"Budgeting at last year's rate misses by over 5% in 42% of state-years. A flat 3% cuts that to 13%.",how:"Backtested 4 budgeting rules across 51 states and 16 years of EIA prices.",
    origin:"Idea from my Hamm internship; built for an Oklahoma State agentic AI course.",tools:["Python","pandas","Backtesting","EIA API"],demo:"waffle",
    links:[["Read the report","https://srikarananand.github.io/Electricity-Cost-Risk-Study/",1],["View code","https://github.com/srikarananand/Electricity-Cost-Risk-Study"]]},
-  {id:"askkpi",feat:1,cross:1,tag:"KPI governance · Data engineering",t:"Can a business question get a governed answer?",d:[],r:["ai","de","bi"],
+  {id:"askkpi",feat:1,cross:1,tag:"KPI governance · Data engineering",t:"Can a business question get a governed answer?",d:[],r:["ai","bi"],
    res:"On 115 new questions: 90% answered correctly, 96% of out-of-scope questions declined.",how:"Each question maps to one of 10 approved metrics with fixed SQL. The model never writes a number.",
    lim:"Only the rule-based router is measured so far.",tools:["Python","SQLite","Semantic layer","MCP"],demo:"ask",
    links:[["Read the report","https://srikarananand.github.io/Ask-the-KPI/",1],["View code","https://github.com/srikarananand/Ask-the-KPI"]]},
@@ -637,11 +635,11 @@ var PROJ=[
 var EXP=[
   {id:"accuserve",when:"Jul 2026 – Oct 2026",where:"Denver, CO",co:"Accuserve Solutions",sub:"Insurance claims and restoration · Financial Business Analyst",d:["insurance","finance"],r:["bi","ai","fin","ba"],tools:["Power BI","AI agents","NetSuite"],
    items:[["Power BI rollout","Moved leaders from spreadsheet reports to a live Power BI dashboard each."],["FP&A automation","AI agents that pull and reconcile NetSuite data. <em>72%</em> less data-gathering time."],["Carrier contract assistant","An AI assistant that finds each carrier's contract terms on request."]]},
-  {id:"osu",when:"Jan 2025 – May 2026",where:"Stillwater, OK",co:"Oklahoma State University",sub:"Graduate Teaching Assistant, Business Analytics and Data Science",d:["policy"],r:["bi","da","de"],tools:["Python","SQL"],
+  {id:"osu",when:"Jan 2025 – May 2026",where:"Stillwater, OK",co:"Oklahoma State University",sub:"Graduate Teaching Assistant, Business Analytics and Data Science",d:["policy"],r:["bi","da"],tools:["Python","SQL"],
    items:[["Reporting automation","Automated recurring program reporting with Python. <em>40%</em> less effort."],["Teaching","Taught SQL, Python and analytics; presented outcome analysis to faculty."]]},
   {id:"hamm",when:"Aug 2025 – Dec 2025",where:"Oklahoma City, OK",co:"Hamm Institute for American Energy",sub:"Research Analyst Intern on Oklahoma's first nuclear power study",d:["energy","policy"],r:["ai","da","ds"],tools:["RAG","Python"],
    items:[["Research assistant","Built an assistant that answers questions on state energy plans, with sources."],["Energy goals check","Tested state energy goals against EIA production and consumption data."],["Follow-on projects","The electricity budget study and the produced water study below both grew out of this internship."]]},
-  {id:"deloitte",when:"Jul 2022 – Jul 2024",where:"Bengaluru, India",co:"Deloitte",sub:"Risk Advisory, Deloitte USI · Business Analyst",d:["energy","supply"],r:["bi","ba","da","de","cons"],tools:["Python","SQL","Power BI"],
+  {id:"deloitte",when:"Jul 2022 – Jul 2024",where:"Bengaluru, India",co:"Deloitte",sub:"Risk Advisory, Deloitte USI · Business Analyst",d:["energy","supply"],r:["bi","ba","da","cons"],tools:["Python","SQL","Power BI"],
    meta:[["Domains","Supply chain, procurement and energy infrastructure"],["Focus","Data management, procurement analytics, BI reporting and asset-data quality, as a data and analytics consultant"]],
    items:[["Data consolidation","Moved client data from multiple different sources onto one central server. The Python pipelines I built for it made dashboards load <em>66%</em> faster and allowed near-real-time reporting."],["Executive dashboards","Built SQL-driven Power BI dashboards that senior client stakeholders used to make vendor, procurement and distribution decisions. I also kept the asset records behind them, covering <em>5,000+ miles</em> of infrastructure, accurate and audit-ready."],["Cyber and strategic risk","Worked with cybersecurity teams to assess cyber and strategic risk data templates for the client. I learned to start from the client's question and bring in the right specialists to answer it."]]}
 ];
