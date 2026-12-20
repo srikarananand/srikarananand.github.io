@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Srikaran Anand · Business Analyst | Knowledge Management, Requirements, Power BI Dashboards</title>
-<meta name="description" content="Srikaran Anand is a business analyst with experience in knowledge management, requirements documentation, user acceptance testing and Power BI dashboards, formerly at Deloitte. His portfolio reads like a BI report: filter his work by domain and role, and trace every metric to its source.">
+<title>Srikaran Anand · Business Analyst | Requirements, KPI Reporting, Power BI | Ex-Deloitte</title>
+<meta name="description" content="Srikaran Anand is a business analyst, formerly at Deloitte, who turns stakeholder questions into requirements, KPI definitions, user acceptance testing and Power BI dashboards, and automates the reporting behind them. His portfolio reads like a BI report: filter his work by domain and role, and trace every metric to its source.">
 <meta name="author" content="Srikaran Anand">
 <link rel="canonical" href="https://srikarananand.github.io/">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -12,7 +12,7 @@
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Srikaran Anand">
-<meta property="og:title" content="Srikaran Anand · Business Analyst, Knowledge Management &amp; BI">
+<meta property="og:title" content="Srikaran Anand · Business Analyst, Requirements &amp; KPI Reporting">
 <meta property="og:description" content="A portfolio built like a BI report: filter by domain and role, trace every metric to its source.">
 <meta property="og:url" content="https://srikarananand.github.io/">
 <meta property="og:image" content="https://srikarananand.github.io/assets/og-card-v2.jpg">
@@ -24,7 +24,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Srikaran Anand","url":"https://srikarananand.github.io/","image":"https://srikarananand.github.io/assets/img/headshot-cutout.webp","jobTitle":"Business Analyst","address":{"@type":"PostalAddress","addressRegion":"CA","addressCountry":"US"},"alumniOf":"Oklahoma State University","sameAs":["https://linkedin.com/in/srikarananand","https://github.com/srikarananand"]}
+{"@context":"https://schema.org","@type":"Person","name":"Srikaran Anand","url":"https://srikarananand.github.io/","image":"https://srikarananand.github.io/assets/img/headshot-cutout.webp","jobTitle":"Business Analyst","knowsAbout":["Business analysis","Requirements gathering","User acceptance testing","KPI reporting","Power BI","SQL","Python","FP&A automation"],"address":{"@type":"PostalAddress","addressRegion":"CA","addressCountry":"US"},"alumniOf":"Oklahoma State University","sameAs":["https://linkedin.com/in/srikarananand","https://github.com/srikarananand"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -481,10 +481,10 @@ kbd{font:500 12px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--s
               <div>
                 <p class="status"><i aria-hidden="true"></i>Open to work · can start now</p>
                 <h2>Srikaran Anand</h2>
-                <p class="role">Business Analyst · Knowledge Management &amp; BI</p>
+                <p class="role">Business Analyst · Requirements, KPI Reporting &amp; BI</p>
               </div>
             </div>
-            <p class="pos">I write down what a team needs, keep its knowledge organized so people can reuse it, and build the dashboards and reports it works from. I have done this at Deloitte and in insurance, and I automate the manual work behind the reports.</p>
+            <p class="pos">I turn a vague business question into clear requirements and KPI definitions, then build the Power BI dashboards and automated reports the team works from. I have done this at Deloitte and in insurance finance, where automation cut monthly data gathering by 72%.</p>
             <div class="act">
               <a class="btn pri" href="mailto:srikaran13@gmail.com">Email me</a>
               <a class="btn" href="#projects">See projects</a>
@@ -492,7 +492,7 @@ kbd{font:500 12px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--s
             </div>
           </div>
           <dl class="facts">
-            <div><dt>Looking for</dt><dd><b>Business analyst, knowledge management, BI</b><br><span>Also data analyst, AI analytics, supply chain, procurement, planning and data science roles</span></dd></div>
+            <div><dt>Looking for</dt><dd><b>Business analyst</b><br><span>Also business systems analyst, financial business analyst, BI and data analyst roles</span></dd></div>
             <div><dt>Work status</dt><dd><b>U.S. work authorized</b><br><span>OPT through July 2027, plus STEM OPT</span></dd></div>
             <div><dt>Location</dt><dd><b>California</b><br><span>Open to relocate, or remote</span></dd></div>
             <div><dt>Type</dt><dd><b>Full-time or contract</b></dd></div>
@@ -1160,9 +1160,9 @@ function renderSheet(o){
   const skills=grp.map(g=>{const pool=g[1].flatMap(i=>SKILLS[i][1]);const l=pool.slice().sort((a,b)=>(used[b.toLowerCase()]?1:0)-(used[a.toLowerCase()]?1:0)).slice(0,o.sk);return '<div><b>'+g[0]+':</b> '+l.map(esc).join(", ")+'</div>'}).join("");
   const firstSent=t=>{const m=String(t).match(/^.*?[.!?](\s|$)/);return m?m[0].trim():t};
   const nBul=j=>{const m=any&&matches(j);if(j.id==="hamm"||j.id==="osu")return m?o.sec:1;return any&&!m?1:3};
-  return '<div class="ps-h"><h1>Srikaran Anand</h1><p class="t">Business Analyst, Knowledge Management &amp; BI'+(S.role&&S.role!=='ba'&&S.role!=='km'?' · '+esc(nameOf(ROLES,S.role)):'')+'</p></div>'+
+  return '<div class="ps-h"><h1>Srikaran Anand</h1><p class="t">Business Analyst · Requirements, KPI Reporting &amp; BI'+(S.role&&S.role!=='ba'&&S.role!=='km'?' · '+esc(nameOf(ROLES,S.role)):'')+'</p></div>'+
     '<p class="ps-c">srikaran13@gmail.com · (405) 780-3336 · linkedin.com/in/srikarananand · srikarananand.github.io<br>California, open to relocate or remote · U.S. work authorized (OPT through July 2027, plus STEM OPT)</p>'+
-    '<p class="ps-sum">I write down what a team needs, keep its knowledge organized so people can reuse it, and build the dashboards and reports it works from. I have done this at Deloitte and in insurance, and I automate the manual work behind the reports.</p>'+
+    '<p class="ps-sum">I turn a vague business question into clear requirements and KPI definitions, then build the Power BI dashboards and automated reports the team works from. I have done this at Deloitte and in insurance finance, where automation cut monthly data gathering by 72%.</p>'+
     '<h2>Selected results</h2><div class="ps-kpis">'+kp.map(k=>'<div><b>'+esc(k.val)+(k.u?(k.u[0]==='%'?'':' ')+esc(k.u):'')+'</b> '+esc(k.lab)+'</div>').join("")+'</div>'+
     '<h2>Experience</h2>'+jobs.map(j=>'<div class="ps-job"><div class="r1"><b>'+esc(j.co)+'</b><span>'+esc(j.when)+' · '+esc(j.where)+'</span></div><div class="r2">'+esc(j.sub)+'</div><ul>'+
       j.items.slice(0,nBul(j)).map(i=>'<li><b>'+esc(i[0])+'.</b> '+esc(strip(i[1]))+'</li>').join("")+'</ul></div>').join("")+

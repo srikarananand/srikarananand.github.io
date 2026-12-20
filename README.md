@@ -1,8 +1,8 @@
-# Srikaran Anand: data and analytics portfolio
+# Srikaran Anand: business analyst portfolio
 
 **Live site: [srikarananand.github.io](https://srikarananand.github.io/)**
 
-I build KPI dashboards and forecasts for energy, supply chain and insurance operations teams, so reporting takes less time and budgets miss less often. I am looking for BI, data analysis and analytics consulting roles, plus supply chain, planning and data science roles.
+I am a business analyst (ex-Deloitte). I turn stakeholder questions into requirements and KPI definitions, then build the Power BI dashboards and automated reports teams work from. I am looking for business analyst roles, plus business systems, financial business analyst, BI and data analyst roles.
 
 - M.S., Business Analytics and Data Science, Oklahoma State University (2024 to 2026)
 - U.S. work authorized (OPT through July 2027, plus STEM OPT). Based in California, open to relocate or remote.
